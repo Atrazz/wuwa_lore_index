@@ -144,6 +144,11 @@
   "ctx": "Brant welcomed Rover and Abby aboard his ship as guests of honour.",
   "basis": "stated"
  },
+ "Abby|Buling": {
+  "rel": "Ghost-hunting partners",
+  "ctx": "Buling and Abby look into a \"ghost\" sighting together; Buling explains the Soul Summoning ritual to Abby and calls it a scam that preys on grief.",
+  "basis": "stated"
+ },
  "Abby|Camellya": {
   "rel": "Black Shores acquaintances",
   "ctx": "Camellya cuts Abby's photo time short.",
@@ -1689,6 +1694,26 @@
   "ctx": "Scar taunts Septimont's gladiators while Iuno tracks his frequency.",
   "basis": "stated"
  },
+ "Jadie|Jingran": {
+  "rel": "Comrades in arms",
+  "ctx": "Jadie arrives with her Lancers to hold the line against the Autopuppets, and Jingran stays back to help her.",
+  "basis": "stated"
+ },
+ "Jadie|Qingxiao": {
+  "rel": "Uneasy allies",
+  "ctx": "Jadie knows Qingxiao's name without being told and warns her about the Reeling Fog; Qingxiao admits Jadie's words have not been false.",
+  "basis": "stated"
+ },
+ "Jadie|Rover": {
+  "rel": "Guide in the Domain",
+  "ctx": "Jadie helps Rover in the Xuanyuan Domain while bending the Sentinel's rules; Rover calls out that she has been keeping things from them, and they close the Hidden Data case together.",
+  "basis": "stated"
+ },
+ "Jadie|Ruoyun": {
+  "rel": "Alter ego",
+  "ctx": "Ruoyun says she slips out for fresh air \"through Jadie\"; Jadie insists the one Rover just saw was Ruoyun and \"this, right here, is Jadie.\"",
+  "basis": "stated"
+ },
  "Jianxin|Jiyan": {
   "rel": "Comrades in arms",
   "ctx": "Jianxin holds the base while General Jiyan leads the push against the Threnodian.",
@@ -1747,6 +1772,11 @@
  "Jingran|Rover": {
   "rel": "Allies",
   "ctx": "Rover and Jingran fight together in Mengzhou; Rover keeps his Qingfu pendant.",
+  "basis": "stated"
+ },
+ "Jingran|Ruoyun": {
+  "rel": "Allies in the Hold",
+  "ctx": "Jingran tells the legend of Xuanfang's Celestials, the Savantae crew who built the Hold, just as Ruoyun notices her knowledge restrictions lifting.",
   "basis": "stated"
  },
  "Jingran|Suisui": {
@@ -2259,6 +2289,11 @@
   "ctx": "Rover calls Qingxiao their partner and protects her through Song of the Heart Sword.",
   "basis": "stated"
  },
+ "Qingxiao|Ruoyun": {
+  "rel": "Old friends",
+  "ctx": "Ruoyun asks Qingxiao about their farewell long ago, which Qingxiao never answered; Qingxiao finally says \"It was worth it.\" Her voice line credits much of the Land of Xuanfang to Ruoyun.",
+  "basis": "stated"
+ },
  "Qingxiao|Suisui": {
   "rel": "Debt of gratitude",
   "ctx": "Qingxiao once cleared Tacet Discords from Suisui's caravan's path through Xuanfang.",
@@ -2317,6 +2352,11 @@
  "Roccia|Zani": {
   "rel": "Easy colleagues",
   "ctx": "Roccia finds Zani the definition of a reliable adult to work with.",
+  "basis": "stated"
+ },
+ "Rover|Ruoyun": {
+  "rel": "Guide in the Domain",
+  "ctx": "Ruoyun projects her consciousness into an Autopuppet to guide Rover, then leads them through the Xuanyuan Domain once her restrictions lift.",
   "basis": "stated"
  },
  "Rover|Sanhua": {

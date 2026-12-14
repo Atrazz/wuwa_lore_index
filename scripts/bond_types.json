@@ -4,7 +4,8 @@
   "Bound across lifetimes",
   "Distant relatives",
   "Guardian & ward",
-  "Sisters"
+  "Sisters",
+  "Mother and son"
  ],
  "Close friends": [
   "Close friends",
@@ -12,7 +13,9 @@
   "Imaginary friend",
   "Inner companion",
   "Partners who keep travelling",
-  "Travel companions"
+  "Travel companions",
+  "Classmates and close friends",
+  "Old friends"
  ],
  "Friends": [
   "Friends",
@@ -30,7 +33,9 @@
   "First friend in Jinzhou",
   "Business friends",
   "Ghost-hunting partners",
-  "Sparring partners"
+  "Sparring partners",
+  "Kindness at Startorch Academy",
+  "Friends at Startorch Academy"
  ],
  "Allies": [
   "Allies",
@@ -84,7 +89,11 @@
   "Researcher & netrunner",
   "Watcher & Rover",
   "Companion of the Sentinel",
-  "Sentinel & dealmaker"
+  "Sentinel & dealmaker",
+  "Partners aboard the train",
+  "Protected during the war",
+  "Guide in the Domain",
+  "Allies in the Hold"
  ],
  "Colleagues": [
   "Academy colleagues",
@@ -142,7 +151,8 @@
   "Math tutor and pupil",
   "Doctor & lost student",
   "Senior & junior Patroller",
-  "Healer"
+  "Healer",
+  "Teacher and student"
  ],
  "Superior & subordinate": [
   "Advisor & Outrider",
@@ -175,7 +185,9 @@
   "Mercenary & General",
   "Patron & bard",
   "Patron & troupe",
-  "A Ranger's view of the general"
+  "A Ranger's view of the general",
+  "Medic and commander",
+  "Officer over a medic"
  ],
  "Rivals": [
   "Friendly rivals",
@@ -323,6 +335,13 @@
   "Magistrate & visitor",
   "Accidental confidante",
   "Lollo customers",
-  "Researcher of her work"
+  "Researcher of her work",
+  "Met aboard the train",
+  "Frequency analysis",
+  "Passenger and conductor",
+  "Bargain in the Somnoire"
+ ],
+ "Other self": [
+  "Alter ego"
  ]
 }

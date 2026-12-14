@@ -36,6 +36,7 @@ characters = [dict(id=n["id"], zh=n.get("zh", ""), playable=n["playable"], title
 
 bonds, dialogue = [], {}
 for l in graph["links"]:
+    if l.get("fromLore"): continue  # game-text pairs WuWa Interact copied from Echo Codex itself
     key = "|".join(sorted((l["source"], l["target"])))
     quests = sorted(l["dialogue"], key=lambda d: d.get("order") if d.get("order") is not None else 999)
     bonds.append(dict(
